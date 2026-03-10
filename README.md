@@ -1,16 +1,13 @@
-Tic Tac Toe 
+Tic Tac Toe Game 
 
-This is a simple Tic Tac Toe game built using React where two players take turns placing X and O on a 3×3 board. The game automatically checks for a winner and highlights the winning combination.
-
-The project demonstrates basic React concepts such as components, props, state management (useState), and event handling.
+Description
+This project is a Tic Tac Toe game built using React. Two players take turns placing X and O on a 3×3 grid. The game automatically checks for a winner after every move and displays the result.
 
 Features
 
-Two-player gameplay
+Two-player gameplay (X and O)
 
-Displays the next player
-
-Detects and shows the winner
+Automatic winner detection
 
 Highlights the winning squares
 
@@ -20,4 +17,10 @@ Move history to view previous moves
 
 Technologies Used
 
-React, JavaScript, HTML, CSS
+React
+
+JavaScript
+
+HTML
+
+CSS
